@@ -45,4 +45,4 @@ Use your own fixed-camera clip. OpenCV learns a background and counts moving reg
 
 ## Credits
 
-I adapted the timing formula and OpenCV processing from [Faris Ruknuddin's traffic project](https://github.com/ZephyrusZorro/ai-traffic-signal-optimization/tree/c51d9c55f851e74696d6952f54bf6a0e712c02cd). My version adds repeatable demand scenarios, a fixed-time comparison, queue and delay measurements, CSV export and tests. The [MIT notice](LICENSE) is included.
+I adapted an existing timing formula and OpenCV pipeline. My version adds repeatable demand scenarios, a fixed-time comparison, queue and delay measurements, CSV export and tests. The [MIT notice](LICENSE) is included.
