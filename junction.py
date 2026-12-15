@@ -15,7 +15,7 @@ SCENARIOS = {
 
 
 def green_time(queue):
-    """Discrete version of Faris Ruknuddin's traffic formula, frozen at phase start."""
+    """Calculate the green duration once at the start of a phase."""
     fraction = min(queue, MAX_DENSITY) / MAX_DENSITY
     return round(MIN_GREEN + fraction * (MAX_GREEN - MIN_GREEN))
 

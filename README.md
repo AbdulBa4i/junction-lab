@@ -42,7 +42,3 @@ python motion.py intersection.mp4 --warmup 30 --min-area 500 > motion.csv
 ```
 
 Use your own fixed-camera clip. OpenCV learns a background and counts moving regions above the area threshold. A bus can split into several regions and stopped vehicles can blend into the background. I keep these counts separate from the arrivals in the simulation.
-
-## Credits
-
-I adapted an existing timing formula and OpenCV pipeline. My version adds repeatable demand scenarios, a fixed-time comparison, queue and delay measurements, CSV export and tests. The [MIT notice](LICENSE) is included.
